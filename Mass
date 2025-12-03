@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Massachusetts High School Sports</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            background-color: #f0f2f5;
+        }
+
+        header {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 30px 10px;
+        }
+
+        nav {
+            background-color: #0055a5;
+            display: flex;
+            justify-content: center;
+            padding: 12px 0;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 25px auto;
+        }
+
+        section {
+            background-color: white;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.12);
+        }
+
+        h2 {
+            color: #003366;
+            margin-bottom: 15px;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        li {
+            margin: 10px 0;
+        }
+
+        .team {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .team img {
+            width: 50px;
+            height: 50px;
+            margin-right: 12px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid #003366;
+        }
+
+        .news-ticker {
+            background-color: #e0e5eb;
+            padding: 12px;
+            overflow: hidden;
+            white-space: nowrap;
+            box-sizing: border-box;
+            border-radius: 5px;
+        }
+
+        .ticker-text {
+            display: inline-block;
+            padding-left: 100%;
+            animation: ticker 20s linear infinite;
+        }
+
+        @keyframes ticker {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-100%); }
+        }
+
+        footer {
+            background-color: #003366;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Massachusetts High School Sports</h1>
+        <p>Your guide to high school teams, schedules, and news!</p>
+    </header>
+
+    <nav>
+        <a href="#sports">Sports</a>
+        <a href="#teams">Teams</a>
+        <a href="#schedules">Schedules</a>
+        <a href="#news">News</a>
+    </nav>
+
+    <div class="container">
+        <!-- Sports Section -->
+        <section id="sports">
+            <h2>Popular Sports</h2>
+            <ul>
+                <li>Football 🏈</li>
+                <li>Basketball 🏀</li>
+                <li>Soccer ⚽</li>
+                <li>Baseball ⚾</li>
+                <li>Track & Field 🏃‍♂️</li>
+                <li>Hockey 🏒</li>
+                <li>Lacrosse 🥍</li>
+            </ul>
+        </section>
+
+        <!-- Teams Section -->
+        <section id="teams">
+            <h2>Top Teams in Massachusetts</h2>
+            <div class="team">
+                <img src="https://via.placeholder.com/50" alt="Boston Latin School Lions Logo">
+                <span>Boston Latin School Lions</span>
+            </div>
+            <div class="team">
+                <img src="https://via.placeholder.com/50" alt="Worcester Academy Spartans Logo">
+                <span>Worcester Academy Spartans</span>
+            </div>
+            <div class="team">
+                <img src="https://via.placeholder.com/50" alt="Milton High Tigers Logo">
+                <span>Milton High Tigers</span>
+            </div>
+            <div class="team">
+                <img src="https://via.placeholder.com/50" alt="Andover High Royals Logo">
+                <span>Andover High Royals</span>
+            </div>
+            <div class="team">
+                <img src="https://via.placeholder.com/50" alt="Newton North Tigers Logo">
+                <span>Newton North Tigers</span>
+            </div>
+        </section>
+
+        <!-- Schedules Section -->
+        <section id="schedules">
+            <h2>Upcoming Games</h2>
+            <ul>
+                <li>Boston Latin vs. Worcester Academy — Nov 10, 7:00 PM</li>
+                <li>Milton High vs. Andover High — Nov 12, 6:30 PM</li>
+                <li>Newton North vs. Boston Latin — Nov 15, 7:00 PM</li>
+                <li>Worcester Academy vs. Milton High — Nov 18, 5:00 PM</li>
+            </ul>
+        </section>
+
+        <!-- News Section with Ticker -->
+        <section id="news">
+            <h2>Latest News</h2>
+            <div class="news-ticker">
+                <div class="ticker-text">
+                    Newton North wins the regional basketball championship! 🏀 &nbsp;&nbsp;&nbsp;
+                    Boston Latin football team ranked top 5 in state! 🏈 &nbsp;&nbsp;&nbsp;
+                    Worcester Academy hockey team makes playoff run! 🏒 &nbsp;&nbsp;&nbsp;
+                    Milton High soccer team advances to semifinals! ⚽
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        &copy; 2025 Massachusetts High School Sports | Created by Kyle Klatt
+    </footer>
+</body>
+</html>
